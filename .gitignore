@@ -1,0 +1,21 @@
+# Local environment
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Everything the program writes lives in ~/.rabbai, never in the checkout.
+# These are here for older layouts that kept state next to the code.
+data/
+rabbai/profile/
+
+# Never commit scans of a siddur — the books are in copyright.
+siddur-pages/
+*.db

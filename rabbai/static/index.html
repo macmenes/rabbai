@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f5673">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RabbAI">
+<title>RabbAI</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+</head>
+<body>
+
+<header>
+  <div class="masthead">
+    <span class="wordmark-he">רַבִּי</span>
+    <span class="wordmark-en">Rabb<b>AI</b></span>
+  </div>
+  <div class="parsha-strip" id="parsha-strip">
+    <span class="loading">Loading this week&rsquo;s parsha&hellip;</span>
+  </div>
+  <nav class="modebar" id="modebar" aria-label="Study mode">
+    <button data-mode="learning" aria-pressed="false">Learning</button>
+    <button data-mode="chat" aria-pressed="true">Chat</button>
+    <button data-mode="recap" aria-pressed="false">Recap</button>
+    <button data-mode="quiz" aria-pressed="false">Quiz</button>
+    <button data-mode="reminder" aria-pressed="false">Reminder</button>
+  </nav>
+</header>
+
+<main id="transcript" aria-live="polite">
+  <div class="empty" id="empty">
+    <span class="he">אֵיזֶהוּ חָכָם? הַלּוֹמֵד מִכָּל אָדָם</span>
+    Who is wise? The one who learns from every person.
+    <br><span style="font-size:13px">Pirkei Avot 4:1</span>
+  </div>
+</main>
+
+<section class="floor" id="floor">
+  <span class="label">Daily floor</span>
+  <button class="check" data-key="modeh_ani" aria-pressed="false" title="Modeh Ani">מוֹדֶה אֲנִי</button>
+  <button class="check" data-key="shema" aria-pressed="false" title="Shema">שְׁמַע</button>
+  <button class="check" data-key="avot" aria-pressed="false" title="Avot">אָבוֹת</button>
+  <span class="streak" id="streak"></span>
+</section>
+
+<form class="composer" id="composer">
+  <div class="ref-row" id="ref-row" hidden>
+    <label for="ref">Reference</label>
+    <input id="ref" name="ref" placeholder="Deuteronomy 11:26-12:10" autocomplete="off">
+  </div>
+  <div class="input-row">
+    <textarea id="message" rows="1" placeholder="Ask, or paste a text to work through&hellip;"
+              autocomplete="off" autocapitalize="sentences"></textarea>
+    <button class="send" id="send" type="submit">Ask</button>
+  </div>
+  <div class="hint">
+    <span id="hint-left">Enter to send &middot; Shift+Enter for a new line</span>
+    <span id="hint-right"></span>
+  </div>
+</form>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
